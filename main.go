@@ -1,4 +1,4 @@
-// Command agent-fork finds the coding agent running in a Rex pane and prints
+// Command rex-agent-fork finds the coding agent running in a Rex pane and prints
 // the command that forks its conversation.
 package main
 
@@ -10,7 +10,7 @@ import (
 	"os"
 )
 
-const usage = `Usage: agent-fork detect --block BLOCK_ID
+const usage = `Usage: rex-agent-fork detect --block BLOCK_ID
 
 Prints the agent in the Rex pane and the command that forks its conversation,
 as JSON: {"agent", "session", "cwd", "args"}. Exits 1 with a message on stderr

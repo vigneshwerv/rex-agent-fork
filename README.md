@@ -1,17 +1,17 @@
-# agent-fork
+# rex-agent-fork
 
 Finds the coding agent running in a [Rex](https://www.superlogical.com/rex) pane and prints the command that forks its conversation. Supports Claude Code and Codex.
 
 ## Install
 
 ```sh
-brew install vigneshwerv/tap/agent-fork
+brew install vigneshwerv/tap/rex-agent-fork
 ```
 
 ## Usage
 
 ```sh
-agent-fork detect --block "$REX_BLOCK"
+rex-agent-fork detect --block "$REX_BLOCK"
 ```
 
 ```json
