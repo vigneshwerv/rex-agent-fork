@@ -30,9 +30,7 @@ Run `<agent> <args...> [prompt]` to start the fork.
 | Agent | Source | Fork command |
 | --- | --- | --- |
 | Claude Code | The resume record Claude Code reports to Rex (`rex block call program_resume_records`) for the pane's foreground process. When there is none, `~/.claude/sessions/<pid>.json`. | `claude --resume <id> --fork-session` |
-| Codex | The newest user thread in `~/.codex/state_<n>.sqlite` whose folder is the pane's folder. Threads named in the pane title, which Codex sets to `<thread name> \| <folder>`, come first. Codex reports no resume record, and its shared app-server runs its hooks, so nothing else ties the pane's process to a thread. | `codex fork <id>` |
-
-Two Codex panes in the same folder with the same thread name are told apart only by recency.
+| Codex | The newest user thread in `~/.codex/state_<n>.sqlite` whose folder is the pane's folder. Threads named in the pane title, which Codex sets to `<thread name> \| <folder>`, come first. Codex reports no resume record, and its shared app-server runs its hooks, so nothing else ties the pane's process to a thread. Two Codex panes in the same folder with the same thread name are told apart only by recency. | `codex fork <id>` |
 
 ## Requirements
 
